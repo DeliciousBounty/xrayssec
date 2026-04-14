@@ -43,3 +43,4 @@ transformed_jira_data.md
 .env.*.local
 *.bak
 *.backup
+.env.real
